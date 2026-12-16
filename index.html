@@ -243,8 +243,41 @@
                   <p>Velvety dark brown-charcoal that softens architectural edges. Dramatic on paneled walls, libraries, and cabinetry.</p>
                   <p class="pairing-tip"><strong>Pairs well with:</strong> Oatmeal Linen, travertine, warm brass.</p>
                 </article>
+
+                <!-- Dynamic Readout for Fan Deck / Custom Shades (Populated by JS) -->
+                <article class="readout-card info-custom" id="custom-readout">
+                  <div class="readout-top">
+                    <span class="code-pill" id="custom-code-pill">TT-01 · #F4EFE6</span>
+                    <span class="lrv-badge" id="custom-lrv-badge">LRV 84</span>
+                  </div>
+                  <h4 id="custom-color-name">Chalk Plaster</h4>
+                  <p id="custom-color-desc">Warm Alabaster · Matte finish previewed in the Live Room Studio.</p>
+                  <p class="pairing-tip" id="custom-color-pairing"><strong>Tip:</strong> Click any fan deck card below to test it here.</p>
+                </article>
+
+                <div class="readout-actions">
+                  <button type="button" class="mini-btn" id="copy-color-btn">Copy Hex</button>
+                  <button type="button" class="mini-btn mini-btn-accent" id="save-color-btn">+ Save to Sample Kit</button>
+                  <label class="custom-picker-label" title="Try any custom wall color">
+                    <span>Custom Tint</span>
+                    <input type="color" id="custom-wall-picker" value="#EAE3D5" aria-label="Pick a custom wall color">
+                  </label>
+                </div>
               </div>
             </div>
+          </div>
+        </div>
+
+        <!-- Saved Sample Kit Bar -->
+        <div class="sample-kit-bar" id="sample-kit-bar" hidden>
+          <div class="kit-info">
+            <strong>Your Sample Kit</strong>
+            <span id="kit-count">0 shades saved</span>
+          </div>
+          <div class="kit-swatches" id="kit-swatches"></div>
+          <div class="kit-actions">
+            <button type="button" class="mini-btn" id="copy-kit-btn">Copy Palette</button>
+            <button type="button" class="mini-btn" id="clear-kit-btn">Clear</button>
           </div>
         </div>
       </div>
@@ -258,12 +291,26 @@
             <p class="eyebrow">2026 Palette Index</p>
             <h2>The Interior Fan Deck</h2>
           </div>
-          <p class="section-note">Twelve signature shades organized by undertone and room mood.</p>
+          <p class="section-note">Twelve signature shades organized by undertone and room mood. Click any card to preview it on the wall.</p>
         </div>
 
-        <div class="deck-grid">
+        <!-- Filter & Search Controls -->
+        <div class="deck-toolbar">
+          <div class="filter-pills" role="group" aria-label="Filter paint colors by mood">
+            <button type="button" class="filter-pill is-active" data-filter="all">All (12)</button>
+            <button type="button" class="filter-pill" data-filter="neutral">Neutrals</button>
+            <button type="button" class="filter-pill" data-filter="botanical">Botanicals</button>
+            <button type="button" class="filter-pill" data-filter="earthy">Warm &amp; Earthy</button>
+            <button type="button" class="filter-pill" data-filter="moody">Deep &amp; Moody</button>
+          </div>
+          <div class="deck-search">
+            <input type="search" id="deck-search-input" placeholder="Search name, code, or finish..." aria-label="Search paint colors">
+          </div>
+        </div>
+
+        <div class="deck-grid" id="deck-grid">
           <!-- Card 1 -->
-          <article class="paint-card">
+          <article class="paint-card" data-category="neutral" data-hex="#F4EFE6" data-lrv="84" data-code="TT-01" data-name="Chalk Plaster" data-undertone="Warm Alabaster" data-finish="Matte">
             <div class="paint-chip" style="background-color: #F4EFE6;">
               <span class="finish-tag">Matte</span>
             </div>
@@ -278,7 +325,7 @@
           </article>
 
           <!-- Card 2 -->
-          <article class="paint-card">
+          <article class="paint-card" data-category="neutral" data-hex="#EAE3D5" data-lrv="76" data-code="TT-04" data-name="Oatmeal Linen" data-undertone="Soft Greige" data-finish="Eggshell">
             <div class="paint-chip" style="background-color: #EAE3D5;">
               <span class="finish-tag">Eggshell</span>
             </div>
@@ -293,7 +340,7 @@
           </article>
 
           <!-- Card 3 -->
-          <article class="paint-card">
+          <article class="paint-card" data-category="neutral" data-hex="#D8CFC2" data-lrv="61" data-code="TT-09" data-name="Warm Travertine" data-undertone="Limestone Beige" data-finish="Matte">
             <div class="paint-chip" style="background-color: #D8CFC2;">
               <span class="finish-tag">Matte</span>
             </div>
@@ -308,7 +355,7 @@
           </article>
 
           <!-- Card 4 -->
-          <article class="paint-card">
+          <article class="paint-card" data-category="neutral" data-hex="#C7B8A5" data-lrv="49" data-code="TT-12" data-name="Dry Sand" data-undertone="Taupe Mineral" data-finish="Satin">
             <div class="paint-chip" style="background-color: #C7B8A5;">
               <span class="finish-tag">Satin</span>
             </div>
@@ -323,7 +370,7 @@
           </article>
 
           <!-- Card 5 -->
-          <article class="paint-card">
+          <article class="paint-card" data-category="botanical" data-hex="#B7C4B4" data-lrv="52" data-code="TT-16" data-name="Lichen Dew" data-undertone="Pale Celadon" data-finish="Eggshell">
             <div class="paint-chip" style="background-color: #B7C4B4;">
               <span class="finish-tag">Eggshell</span>
             </div>
@@ -338,7 +385,7 @@
           </article>
 
           <!-- Card 6 -->
-          <article class="paint-card">
+          <article class="paint-card" data-category="botanical" data-hex="#8FA18E" data-lrv="37" data-code="TT-19" data-name="Eucalyptus Mist" data-undertone="Muted Sage" data-finish="Matte">
             <div class="paint-chip" style="background-color: #8FA18E;">
               <span class="finish-tag">Matte</span>
             </div>
@@ -353,7 +400,7 @@
           </article>
 
           <!-- Card 7 -->
-          <article class="paint-card">
+          <article class="paint-card" data-category="botanical" data-hex="#5E6F5B" data-lrv="18" data-code="TT-23" data-name="Olive Canopy" data-undertone="Deep Moss" data-finish="Satin">
             <div class="paint-chip" style="background-color: #5E6F5B;">
               <span class="finish-tag">Satin</span>
             </div>
@@ -368,7 +415,7 @@
           </article>
 
           <!-- Card 8 -->
-          <article class="paint-card">
+          <article class="paint-card" data-category="earthy" data-hex="#D7B4A5" data-lrv="50" data-code="TT-25" data-name="Blush Plaster" data-undertone="Dusty Rose Clay" data-finish="Matte">
             <div class="paint-chip" style="background-color: #D7B4A5;">
               <span class="finish-tag">Matte</span>
             </div>
@@ -383,7 +430,7 @@
           </article>
 
           <!-- Card 9 -->
-          <article class="paint-card">
+          <article class="paint-card" data-category="earthy" data-hex="#C4765C" data-lrv="25" data-code="TT-27" data-name="Sunbaked Clay" data-undertone="Warm Terracotta" data-finish="Limewash">
             <div class="paint-chip" style="background-color: #C4765C;">
               <span class="finish-tag">Limewash</span>
             </div>
@@ -398,7 +445,7 @@
           </article>
 
           <!-- Card 10 -->
-          <article class="paint-card">
+          <article class="paint-card" data-category="earthy" data-hex="#D1A666" data-lrv="43" data-code="TT-33" data-name="Raw Ochre" data-undertone="Golden Mineral" data-finish="Eggshell">
             <div class="paint-chip" style="background-color: #D1A666;">
               <span class="finish-tag">Eggshell</span>
             </div>
@@ -413,7 +460,7 @@
           </article>
 
           <!-- Card 11 -->
-          <article class="paint-card">
+          <article class="paint-card" data-category="moody" data-hex="#3B5461" data-lrv="10" data-code="TT-42" data-name="Deep Harbor" data-undertone="Slate Teal" data-finish="Matte">
             <div class="paint-chip" style="background-color: #3B5461;">
               <span class="finish-tag">Matte</span>
             </div>
@@ -428,7 +475,7 @@
           </article>
 
           <!-- Card 12 -->
-          <article class="paint-card">
+          <article class="paint-card" data-category="moody" data-hex="#463A34" data-lrv="6" data-code="TT-51" data-name="Smoked Umber" data-undertone="Dark Espresso" data-finish="Satin">
             <div class="paint-chip" style="background-color: #463A34;">
               <span class="finish-tag">Satin</span>
             </div>
@@ -546,11 +593,13 @@
     <div class="container footer-inner">
       <div>
         <strong>Terra &amp; Tone</strong>
-        <p>Zero-VOC mineral interior pigments · Crafted with pure HTML &amp; CSS.</p>
+        <p>Zero-VOC mineral interior pigments · Interactive Room Studio.</p>
       </div>
       <a href="#studio" class="btn btn-ghost">Back to Room Studio ↑</a>
     </div>
   </footer>
 
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js" defer></script>
 </body>
 </html>
