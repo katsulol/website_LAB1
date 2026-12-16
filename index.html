@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terra &amp; Tone — Architectural Interior Paint Colors</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Terra &amp; Tone</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#studio">Live Room Studio</a>
+        <a href="#collections">Color Fan Deck</a>
+        <a href="#pairings">60-30-10 Pairings</a>
+        <a href="#finishes">Finishes</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Architectural Interior Pigments</p>
+          <h1>Color that shifts with the <em>light of your home.</em></h1>
+          <p class="hero-lead">
+            Mineral-rich interior paints formulated for depth, calm, and quiet character.
+            Preview our signature shades on a sunlit architectural wall below—no guesswork required.
+          </p>
+          <div class="hero-actions">
+            <a href="#studio" class="btn btn-primary">Try the Room Studio</a>
+            <a href="#collections" class="btn btn-ghost">Browse Fan Deck</a>
+          </div>
+        </div>
+
+        <!-- Decorative Fan-Deck Stack -->
+        <div class="hero-fan" aria-hidden="true">
+          <div class="fan-chip fan-1">
+            <span>TT-04</span>
+            <strong>Oatmeal Linen</strong>
+          </div>
+          <div class="fan-chip fan-2">
+            <span>TT-19</span>
+            <strong>Eucalyptus Mist</strong>
+          </div>
+          <div class="fan-chip fan-3">
+            <span>TT-27</span>
+            <strong>Sunbaked Clay</strong>
+          </div>
+          <div class="fan-chip fan-4">
+            <span>TT-42</span>
+            <strong>Deep Harbor</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Pure-CSS Live Room Studio -->
+    <section id="studio" class="studio-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Interactive Preview</p>
+            <h2>Live Wall &amp; Light Studio</h2>
+          </div>
+          <p class="section-note">Select a pigment chip and toggle between Morning Daylight and Evening Lamp.</p>
+        </div>
+
+        <div class="studio-wrapper">
+          <!-- Pure-CSS State Inputs (Radio for wall color, Checkbox for lighting) -->
+          <input type="radio" name="wall-color" id="c-linen" class="sr-radio" checked>
+          <input type="radio" name="wall-color" id="c-sage" class="sr-radio">
+          <input type="radio" name="wall-color" id="c-clay" class="sr-radio">
+          <input type="radio" name="wall-color" id="c-ochre" class="sr-radio">
+          <input type="radio" name="wall-color" id="c-harbor" class="sr-radio">
+          <input type="radio" name="wall-color" id="c-espresso" class="sr-radio">
+          <input type="checkbox" id="evening-light" class="sr-check">
+
+          <div class="studio-grid">
+            <!-- Left: CSS-Drawn Architectural Room Vignette -->
+            <div class="room-stage">
+              <div class="room-scene">
+                <!-- Painted Wall -->
+                <div class="room-wall">
+                  <!-- Diagonal Sunlight / Ambient Wash -->
+                  <div class="light-wash"></div>
+                  <!-- Arched Alcove -->
+                  <div class="room-arch">
+                    <div class="arch-inner"></div>
+                  </div>
+                  <!-- Framed Minimalist Art -->
+                  <div class="wall-frame">
+                    <div class="art-mat">
+                      <div class="art-shape"></div>
+                    </div>
+                  </div>
+                  <!-- Floating Oak Shelf & Vase -->
+                  <div class="oak-shelf">
+                    <div class="ceramic-vase"></div>
+                    <div class="small-bowl"></div>
+                  </div>
+                </div>
+                <!-- Wainscoting & Baseboard -->
+                <div class="room-trim"></div>
+                <!-- Warm Timber Floor -->
+                <div class="room-floor"></div>
+                <!-- Evening Lamp Glow Overlay -->
+                <div class="evening-overlay"></div>
+              </div>
+
+              <!-- Lighting Mode Toggle -->
+              <div class="lighting-bar">
+                <label for="evening-light" class="light-switch">
+                  <span class="light-icon sun">☀ Morning Daylight</span>
+                  <span class="toggle-track"><span class="toggle-thumb"></span></span>
+                  <span class="light-icon moon">☾ Evening Lamp</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Right: Swatch Picker & Dynamic Color Readout -->
+            <div class="studio-controls">
+              <h3>Choose a Wall Pigment</h3>
+              <div class="swatch-picker">
+                <label for="c-linen" class="swatch-btn">
+                  <span class="swatch-dot" style="--dot: #EAE3D5;"></span>
+                  <span class="swatch-text">
+                    <strong>Oatmeal Linen</strong>
+                    <small>TT-04</small>
+                  </span>
+                </label>
+
+                <label for="c-sage" class="swatch-btn">
+                  <span class="swatch-dot" style="--dot: #8FA18E;"></span>
+                  <span class="swatch-text">
+                    <strong>Eucalyptus Mist</strong>
+                    <small>TT-19</small>
+                  </span>
+                </label>
+
+                <label for="c-clay" class="swatch-btn">
+                  <span class="swatch-dot" style="--dot: #C4765C;"></span>
+                  <span class="swatch-text">
+                    <strong>Sunbaked Clay</strong>
+                    <small>TT-27</small>
+                  </span>
+                </label>
+
+                <label for="c-ochre" class="swatch-btn">
+                  <span class="swatch-dot" style="--dot: #D1A666;"></span>
+                  <span class="swatch-text">
+                    <strong>Raw Ochre</strong>
+                    <small>TT-33</small>
+                  </span>
+                </label>
+
+                <label for="c-harbor" class="swatch-btn">
+                  <span class="swatch-dot" style="--dot: #3B5461;"></span>
+                  <span class="swatch-text">
+                    <strong>Deep Harbor</strong>
+                    <small>TT-42</small>
+                  </span>
+                </label>
+
+                <label for="c-espresso" class="swatch-btn">
+                  <span class="swatch-dot" style="--dot: #463A34;"></span>
+                  <span class="swatch-text">
+                    <strong>Smoked Umber</strong>
+                    <small>TT-51</small>
+                  </span>
+                </label>
+              </div>
+
+              <!-- Color Details Cards (Switched via CSS :checked) -->
+              <div class="color-readout">
+                <article class="readout-card info-linen">
+                  <div class="readout-top">
+                    <span class="code-pill">TT-04 · #EAE3D5</span>
+                    <span class="lrv-badge">LRV 76</span>
+                  </div>
+                  <h4>Oatmeal Linen</h4>
+                  <p>A soft, unbleached neutral with subtle warm greige undertones. Expands north-facing rooms without feeling stark.</p>
+                  <p class="pairing-tip"><strong>Pairs well with:</strong> White oak, brushed brass, Smoked Umber trim.</p>
+                </article>
+
+                <article class="readout-card info-sage">
+                  <div class="readout-top">
+                    <span class="code-pill">TT-19 · #8FA18E</span>
+                    <span class="lrv-badge">LRV 37</span>
+                  </div>
+                  <h4>Eucalyptus Mist</h4>
+                  <p>Muted botanical green tempered with silver-gray mineral pigment. Restorative in bedrooms, studies, and kitchens.</p>
+                  <p class="pairing-tip"><strong>Pairs well with:</strong> Warm linen, soapstone, aged bronze.</p>
+                </article>
+
+                <article class="readout-card info-clay">
+                  <div class="readout-top">
+                    <span class="code-pill">TT-27 · #C4765C</span>
+                    <span class="lrv-badge">LRV 25</span>
+                  </div>
+                  <h4>Sunbaked Clay</h4>
+                  <p>Earthy terracotta softened by chalky rose undertones. Glows in late afternoon light and grounds dining spaces.</p>
+                  <p class="pairing-tip"><strong>Pairs well with:</strong> Travertine, Oatmeal Linen, matte black.</p>
+                </article>
+
+                <article class="readout-card info-ochre">
+                  <div class="readout-top">
+                    <span class="code-pill">TT-33 · #D1A666</span>
+                    <span class="lrv-badge">LRV 43</span>
+                  </div>
+                  <h4>Raw Ochre</h4>
+                  <p>Golden mineral yellow with an antique, sun-washed warmth. Ideal for entryways, reading nooks, and breakfast rooms.</p>
+                  <p class="pairing-tip"><strong>Pairs well with:</strong> Deep Harbor, walnut, unlacquered brass.</p>
+                </article>
+
+                <article class="readout-card info-harbor">
+                  <div class="readout-top">
+                    <span class="code-pill">TT-42 · #3B5461</span>
+                    <span class="lrv-badge">LRV 10</span>
+                  </div>
+                  <h4>Deep Harbor</h4>
+                  <p>A moody slate-teal with balanced blue and charcoal depth. Creates intimate, enveloping walls in living rooms.</p>
+                  <p class="pairing-tip"><strong>Pairs well with:</strong> Raw Ochre, chalk white, cognac leather.</p>
+                </article>
+
+                <article class="readout-card info-espresso">
+                  <div class="readout-top">
+                    <span class="code-pill">TT-51 · #463A34</span>
+                    <span class="lrv-badge">LRV 6</span>
+                  </div>
+                  <h4>Smoked Umber</h4>
+                  <p>Velvety dark brown-charcoal that softens architectural edges. Dramatic on paneled walls, libraries, and cabinetry.</p>
+                  <p class="pairing-tip"><strong>Pairs well with:</strong> Oatmeal Linen, travertine, warm brass.</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curated Paint Fan Deck -->
+    <section id="collections" class="collections-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">2026 Palette Index</p>
+            <h2>The Interior Fan Deck</h2>
+          </div>
+          <p class="section-note">Twelve signature shades organized by undertone and room mood.</p>
+        </div>
+
+        <div class="deck-grid">
+          <!-- Card 1 -->
+          <article class="paint-card">
+            <div class="paint-chip" style="background-color: #F4EFE6;">
+              <span class="finish-tag">Matte</span>
+            </div>
+            <div class="paint-meta">
+              <div class="meta-row">
+                <h3>Chalk Plaster</h3>
+                <span>TT-01</span>
+              </div>
+              <p class="undertone">Warm Alabaster · LRV 84</p>
+              <div class="lrv-bar"><span style="width: 84%;"></span></div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="paint-card">
+            <div class="paint-chip" style="background-color: #EAE3D5;">
+              <span class="finish-tag">Eggshell</span>
+            </div>
+            <div class="paint-meta">
+              <div class="meta-row">
+                <h3>Oatmeal Linen</h3>
+                <span>TT-04</span>
+              </div>
+              <p class="undertone">Soft Greige · LRV 76</p>
+              <div class="lrv-bar"><span style="width: 76%;"></span></div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="paint-card">
+            <div class="paint-chip" style="background-color: #D8CFC2;">
+              <span class="finish-tag">Matte</span>
+            </div>
+            <div class="paint-meta">
+              <div class="meta-row">
+                <h3>Warm Travertine</h3>
+                <span>TT-09</span>
+              </div>
+              <p class="undertone">Limestone Beige · LRV 61</p>
+              <div class="lrv-bar"><span style="width: 61%;"></span></div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="paint-card">
+            <div class="paint-chip" style="background-color: #C7B8A5;">
+              <span class="finish-tag">Satin</span>
+            </div>
+            <div class="paint-meta">
+              <div class="meta-row">
+                <h3>Dry Sand</h3>
+                <span>TT-12</span>
+              </div>
+              <p class="undertone">Taupe Mineral · LRV 49</p>
+              <div class="lrv-bar"><span style="width: 49%;"></span></div>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="paint-card">
+            <div class="paint-chip" style="background-color: #B7C4B4;">
+              <span class="finish-tag">Eggshell</span>
+            </div>
+            <div class="paint-meta">
+              <div class="meta-row">
+                <h3>Lichen Dew</h3>
+                <span>TT-16</span>
+              </div>
+              <p class="undertone">Pale Celadon · LRV 52</p>
+              <div class="lrv-bar"><span style="width: 52%;"></span></div>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="paint-card">
+            <div class="paint-chip" style="background-color: #8FA18E;">
+              <span class="finish-tag">Matte</span>
+            </div>
+            <div class="paint-meta">
+              <div class="meta-row">
+                <h3>Eucalyptus Mist</h3>
+                <span>TT-19</span>
+              </div>
+              <p class="undertone">Muted Sage · LRV 37</p>
+              <div class="lrv-bar"><span style="width: 37%;"></span></div>
+            </div>
+          </article>
+
+          <!-- Card 7 -->
+          <article class="paint-card">
+            <div class="paint-chip" style="background-color: #5E6F5B;">
+              <span class="finish-tag">Satin</span>
+            </div>
+            <div class="paint-meta">
+              <div class="meta-row">
+                <h3>Olive Canopy</h3>
+                <span>TT-23</span>
+              </div>
+              <p class="undertone">Deep Moss · LRV 18</p>
+              <div class="lrv-bar"><span style="width: 18%;"></span></div>
+            </div>
+          </article>
+
+          <!-- Card 8 -->
+          <article class="paint-card">
+            <div class="paint-chip" style="background-color: #D7B4A5;">
+              <span class="finish-tag">Matte</span>
+            </div>
+            <div class="paint-meta">
+              <div class="meta-row">
+                <h3>Blush Plaster</h3>
+                <span>TT-25</span>
+              </div>
+              <p class="undertone">Dusty Rose Clay · LRV 50</p>
+              <div class="lrv-bar"><span style="width: 50%;"></span></div>
+            </div>
+          </article>
+
+          <!-- Card 9 -->
+          <article class="paint-card">
+            <div class="paint-chip" style="background-color: #C4765C;">
+              <span class="finish-tag">Limewash</span>
+            </div>
+            <div class="paint-meta">
+              <div class="meta-row">
+                <h3>Sunbaked Clay</h3>
+                <span>TT-27</span>
+              </div>
+              <p class="undertone">Warm Terracotta · LRV 25</p>
+              <div class="lrv-bar"><span style="width: 25%;"></span></div>
+            </div>
+          </article>
+
+          <!-- Card 10 -->
+          <article class="paint-card">
+            <div class="paint-chip" style="background-color: #D1A666;">
+              <span class="finish-tag">Eggshell</span>
+            </div>
+            <div class="paint-meta">
+              <div class="meta-row">
+                <h3>Raw Ochre</h3>
+                <span>TT-33</span>
+              </div>
+              <p class="undertone">Golden Mineral · LRV 43</p>
+              <div class="lrv-bar"><span style="width: 43%;"></span></div>
+            </div>
+          </article>
+
+          <!-- Card 11 -->
+          <article class="paint-card">
+            <div class="paint-chip" style="background-color: #3B5461;">
+              <span class="finish-tag">Matte</span>
+            </div>
+            <div class="paint-meta">
+              <div class="meta-row">
+                <h3>Deep Harbor</h3>
+                <span>TT-42</span>
+              </div>
+              <p class="undertone">Slate Teal · LRV 10</p>
+              <div class="lrv-bar"><span style="width: 10%;"></span></div>
+            </div>
+          </article>
+
+          <!-- Card 12 -->
+          <article class="paint-card">
+            <div class="paint-chip" style="background-color: #463A34;">
+              <span class="finish-tag">Satin</span>
+            </div>
+            <div class="paint-meta">
+              <div class="meta-row">
+                <h3>Smoked Umber</h3>
+                <span>TT-51</span>
+              </div>
+              <p class="undertone">Dark Espresso · LRV 6</p>
+              <div class="lrv-bar"><span style="width: 6%;"></span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curated 60-30-10 Room Pairings -->
+    <section id="pairings" class="pairings-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Designer Formulas</p>
+            <h2>Room-by-Room 60·30·10 Pairings</h2>
+          </div>
+          <p class="section-note">Balanced proportions: 60% dominant wall, 30% cabinetry or trim, 10% accent.</p>
+        </div>
+
+        <div class="pairing-grid">
+          <article class="pairing-card">
+            <div class="proportion-bar">
+              <span class="seg-60" style="background: #EAE3D5;" title="60% Oatmeal Linen">60%</span>
+              <span class="seg-30" style="background: #8FA18E;" title="30% Eucalyptus Mist">30%</span>
+              <span class="seg-10" style="background: #463A34;" title="10% Smoked Umber">10%</span>
+            </div>
+            <h3>Quiet Living Room</h3>
+            <p>Oatmeal Linen walls keep the room airy, grounded by Eucalyptus Mist built-ins and Smoked Umber window frames.</p>
+            <ul class="pairing-list">
+              <li><i style="background:#EAE3D5"></i><strong>Walls:</strong> Oatmeal Linen (TT-04)</li>
+              <li><i style="background:#8FA18E"></i><strong>Millwork:</strong> Eucalyptus Mist (TT-19)</li>
+              <li><i style="background:#463A34"></i><strong>Trim:</strong> Smoked Umber (TT-51)</li>
+            </ul>
+          </article>
+
+          <article class="pairing-card">
+            <div class="proportion-bar">
+              <span class="seg-60" style="background: #F4EFE6;" title="60% Chalk Plaster">60%</span>
+              <span class="seg-30" style="background: #5E6F5B;" title="30% Olive Canopy">30%</span>
+              <span class="seg-10" style="background: #D1A666;" title="10% Raw Ochre">10%</span>
+            </div>
+            <h3>Botanical Kitchen</h3>
+            <p>Crisp Chalk Plaster walls frame Olive Canopy lower cabinets, finished with a warm touch of Raw Ochre on the island.</p>
+            <ul class="pairing-list">
+              <li><i style="background:#F4EFE6"></i><strong>Walls:</strong> Chalk Plaster (TT-01)</li>
+              <li><i style="background:#5E6F5B"></i><strong>Cabinets:</strong> Olive Canopy (TT-23)</li>
+              <li><i style="background:#D1A666"></i><strong>Accent:</strong> Raw Ochre (TT-33)</li>
+            </ul>
+          </article>
+
+          <article class="pairing-card">
+            <div class="proportion-bar">
+              <span class="seg-60" style="background: #3B5461;" title="60% Deep Harbor">60%</span>
+              <span class="seg-30" style="background: #D8CFC2;" title="30% Warm Travertine">30%</span>
+              <span class="seg-10" style="background: #C4765C;" title="10% Sunbaked Clay">10%</span>
+            </div>
+            <h3>Restful Primary Suite</h3>
+            <p>Cocooning Deep Harbor walls softened by Warm Travertine drapery and Sunbaked Clay ceramic accents.</p>
+            <ul class="pairing-list">
+              <li><i style="background:#3B5461"></i><strong>Walls:</strong> Deep Harbor (TT-42)</li>
+              <li><i style="background:#D8CFC2"></i><strong>Ceiling/Trim:</strong> Warm Travertine (TT-09)</li>
+              <li><i style="background:#C4765C"></i><strong>Accent:</strong> Sunbaked Clay (TT-27)</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Finishes Guide -->
+    <section id="finishes" class="finishes-section">
+      <div class="container">
+        <div class="finishes-box">
+          <div class="finishes-intro">
+            <p class="eyebrow">Surface &amp; Sheen</p>
+            <h2>Choosing the Right Finish</h2>
+            <p>Sheen changes how light bounces across plaster and drywall. Our low-VOC mineral formulas are available in three architectural finishes.</p>
+          </div>
+          <div class="finish-tiers">
+            <div class="finish-item">
+              <span class="sheen-dot sheen-matte"></span>
+              <div>
+                <h4>Velvet Matte (2–4% Sheen)</h4>
+                <p>Absorbs glare and hides wall imperfections. Best for bedrooms, ceilings, and living areas.</p>
+              </div>
+            </div>
+            <div class="finish-item">
+              <span class="sheen-dot sheen-eggshell"></span>
+              <div>
+                <h4>Soft Eggshell (10–15% Sheen)</h4>
+                <p>Wipeable with a gentle glow. Ideal for hallways, dining rooms, and family spaces.</p>
+              </div>
+            </div>
+            <div class="finish-item">
+              <span class="sheen-dot sheen-satin"></span>
+              <div>
+                <h4>Architectural Satin (25–30% Sheen)</h4>
+                <p>Durable, moisture-resistant finish built for kitchens, baths, doors, and trim.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Terra &amp; Tone</strong>
+        <p>Zero-VOC mineral interior pigments · Crafted with pure HTML &amp; CSS.</p>
+      </div>
+      <a href="#studio" class="btn btn-ghost">Back to Room Studio ↑</a>
+    </div>
+  </footer>
+
+</body>
+</html>
